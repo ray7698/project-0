@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beautique Day Spa &amp; Salon | The Curated Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#f0ede9",
+              "surface-container-low": "#f6f3ee",
+              "primary-fixed": "#ffdea5",
+              "surface-tint": "#775a19",
+              "on-secondary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "surface-variant": "#e5e2dd",
+              "surface-container-high": "#ebe8e3",
+              "on-tertiary-container": "#735a31",
+              "surface-dim": "#dcdad5",
+              "outline-variant": "#d1c4be",
+              "on-primary-fixed-variant": "#5d4201",
+              "error-container": "#ffdad6",
+              "on-primary": "#ffffff",
+              "primary-container": "#fcd387",
+              "inverse-primary": "#e9c176",
+              "tertiary-fixed-dim": "#e3c290",
+              "secondary-fixed-dim": "#d5c3ba",
+              "primary-fixed-dim": "#e9c176",
+              "tertiary-container": "#f6d4a1",
+              "on-secondary-container": "#6e6059",
+              "on-primary-fixed": "#261900",
+              "on-error": "#ffffff",
+              "outline": "#807570",
+              "on-tertiary-fixed": "#281900",
+              "error": "#ba1a1a",
+              "on-tertiary": "#ffffff",
+              "primary": "#775a19",
+              "surface": "#fcf9f4",
+              "on-surface": "#1c1c19",
+              "on-surface-variant": "#4e4540",
+              "inverse-on-surface": "#f3f0eb",
+              "on-secondary-fixed-variant": "#51443e",
+              "on-tertiary-fixed-variant": "#59431c",
+              "on-background": "#1c1c19",
+              "secondary-container": "#efdcd3",
+              "on-primary-container": "#775919",
+              "background": "#fcf9f4",
+              "secondary-fixed": "#f2dfd6",
+              "surface-container-highest": "#e5e2dd",
+              "inverse-surface": "#31302d",
+              "tertiary": "#735a31",
+              "on-secondary-fixed": "#231914",
+              "tertiary-fixed": "#ffdeac",
+              "surface-bright": "#fcf9f4",
+              "on-error-container": "#93000a",
+              "secondary": "#695c55",
+              "brand-soft": "#E8D5CC"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif", "serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #775a19 0%, #fcd387 100%);
+        }
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(119, 90, 25, 0.2);
+            color: transparent;
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- Navigation: Minimal and Clean like Bajgart -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-sm h-20 border-b border-surface-variant/30">
+<div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 md:px-12 h-full">
+<a class="flex items-center gap-4 group" href="#">
+<div class="relative w-12 h-12 flex items-center justify-center">
+<div class="absolute inset-0 border border-on-surface/20 rounded-full"></div>
+<svg class="absolute inset-0 w-full h-full -rotate-90" viewbox="0 0 100 100">
+<path d="M 20, 50 a 30,30 0 1,1 60,0 a 30,30 0 1,1 -60,0" fill="transparent" id="curve-nav"></path>
+<text class="text-[6px] uppercase tracking-[0.2em] fill-on-surface-variant font-bold">
+<textpath xlink:href="#curve-nav">Day Spa &amp; Salon • Who we are •</textpath>
+</text>
+</svg>
+<span class="font-headline text-2xl text-primary">B</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-xl tracking-[0.3em] uppercase leading-none">Beautique</span>
+<span class="font-label text-[8px] uppercase tracking-[0.4em] text-on-surface-variant mt-1">Day Spa &amp; Salon</span>
+</div>
+</a>
+<div class="hidden md:flex items-center space-x-10">
+<a class="font-label tracking-widest uppercase text-[10px] font-bold text-on-surface-variant hover:text-primary transition-colors" href="#services">Services</a>
+<a class="font-label tracking-widest uppercase text-[10px] font-bold text-on-surface-variant hover:text-primary transition-colors" href="#gallery">Gallery</a>
+<a class="font-label tracking-widest uppercase text-[10px] font-bold text-on-surface-variant hover:text-primary transition-colors" href="#about">Philosophy</a>
+<button class="bg-on-surface text-white px-6 py-2.5 rounded-full font-label text-[10px] uppercase tracking-widest font-bold hover:bg-primary transition-all">
+                Book Now
+            </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: Large-scale typography, structured grid -->
+<section class="relative min-h-[90vh] flex items-center px-6 md:px-12 py-24">
+<div class="max-w-[1440px] mx-auto w-full grid grid-cols-12 gap-8 items-end">
+<div class="col-span-12 lg:col-span-8 z-10">
+<span class="inline-block font-label uppercase tracking-[0.4em] text-[10px] text-primary font-extrabold mb-6">Established 1956</span>
+<h1 class="font-headline text-6xl md:text-[120px] lg:text-[140px] leading-[0.9] tracking-tighter text-on-surface mb-12">
+                    A brand for <br/>
+<span class="italic font-normal">feeling</span> your <br/>
+                    best self.
+                </h1>
+</div>
+<div class="col-span-12 lg:col-span-4 z-10 lg:pb-12">
+<p class="text-lg text-on-surface-variant mb-10 max-w-sm leading-relaxed">
+                    A curated sanctuary for hair, skin, and spa excellence. Experience luxury redefined through artisanal treatments.
+                </p>
+<div class="flex gap-4">
+<button class="bg-primary text-white px-10 py-5 rounded-full font-label text-xs uppercase tracking-widest font-bold">
+                        Our Services
+                    </button>
+<button class="border border-outline-variant text-on-surface px-10 py-5 rounded-full font-label text-xs uppercase tracking-widest font-bold hover:bg-surface-container transition-colors">
+                        Book Spot
+                    </button>
+</div>
+</div>
+<!-- Large background text -->
+<div class="absolute -bottom-20 right-0 pointer-events-none overflow-hidden select-none whitespace-nowrap">
+<span class="text-[25vw] font-headline font-bold text-outline opacity-10">SANCTUARY</span>
+</div>
+</div>
+</section>
+<!-- Full Width Feature Image -->
+<section class="px-6 md:px-12 mb-32">
+<div class="w-full h-[600px] overflow-hidden rounded-xl bg-surface-container relative">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-[2s]" data-alt="Luxurious spa interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeO1b-fA1avOeaoX856f-lHBL9IewlFQ2qK0AUxTXLmG1GRQXW3jKx6vi8_6YBV4-7hTs88wY0aj3NBDwsk04rWMwUPRAyXj2l5IY5I6g76DxLO2zcZUzbj_c4BkE0pzId1_EkzPil-qofnYoXS-Sitou9GRCDLIhXrOhBol3G2jqfY77KxnWDpg8JZ2w_IgoMWUITpfcDm80d3j-pxi9Eg6_wOgii0CPLe5-DMK3saYSyd4mYCxDfDO8e5dzyq46yXniyHf1i3Q"/>
+<div class="absolute bottom-12 left-12 bg-white p-8 rounded-lg shadow-2xl max-w-sm hidden md:block">
+<p class="font-headline text-2xl italic mb-2">"Traditional elegance meets modern care."</p>
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Serving since 1956</span>
+</div>
+</div>
+</section>
+<!-- Services: Dynamic Masonry Grid -->
+<section class="px-6 md:px-12 mb-40" id="services">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-20">
+<h2 class="font-headline text-5xl md:text-7xl tracking-tighter mb-4">Curated <span class="italic font-normal">Experiences</span></h2>
+<div class="w-24 h-1 bg-primary"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12">
+<!-- Hair Design -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative aspect-[16/9] mb-8 overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Hair stylist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOuxz_NnLFnhHBAEGIoC7BbbrJ0kI3LA4OfW0Tnuo6Ok0ggG1cClFUCUGu7N9fsALdRT_mTBJ3hlwGNAQZxYin6qW6l7HgWpEX0GnY1kZvRqfBsKsp-p48uPR2RmD3NpigEUwedZ-CkFZGTsjQu27RYiGIrJLS0-yKvoPT1iJcex7_X41OXP4eEvUhDePPst-9qp6IzZY4VMLRA1jdIgQcOBKmmmXnhIs9q1RpyoZHjKJrakrK3PNLu4Pkp4tIgAK3FLSo2CfrXg"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<h3 class="font-headline text-3xl mb-4">Hair Design</h3>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold tracking-widest uppercase">Styling</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold tracking-widest uppercase">Color</span>
+</div>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Master-crafted cuts and custom color palettes designed to reflect your unique essence. We believe in hair that tells your story.</p>
+</div>
+</div>
+<!-- Skin Therapy -->
+<div class="md:col-span-4 group cursor-pointer lg:mt-32">
+<div class="relative aspect-[3/4] mb-8 overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Facial treatment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdXM-QGB7aCvtg5TRvYA9B0Gwps53I-ZMVq4Rt9Cf1VWl5VVCMN_pqPmDcXidA2ncqHX5m8JArXMZGRQ9YHhyM0W7rEKKGEHQF90gk1f-J4aluyNlyhWEP_G8JGpXPgpLXws1FRR8w-RMdnrPXhkoA107gNeOrfK7PcWU4V5WnJcVDsLzDvl0gS5PJQu7oNAvEvJ7cosh75Nw9BQOYYCfYVHo0nw6QfxFTOqV-u2PH3lJ-pdqdp5Ekfivf0Em4w0ZcKSNcpmWZOQ"/>
+</div>
+<h3 class="font-headline text-3xl mb-4">Skin Therapy</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Bespoke facials and advanced treatments for a radiant, luminous complexion.</p>
+<a class="font-label text-[10px] uppercase tracking-[0.2em] text-primary font-bold border-b border-primary/20 pb-1" href="#">Discover Ritual</a>
+</div>
+<!-- Spa Rituals (Offset) -->
+<div class="md:col-span-5 group cursor-pointer lg:-mt-20">
+<div class="relative aspect-square mb-8 overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Spa room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA6fuFvvoqUxcDuNC6eOZksWf6bM24B76vkJ-zIJlUBiowRUa1URUhJTFayIoP7JSW1cum-xKwepnTfhemdZgVG0ACvSV77h7lybPiPlEAH85ToPzx3qXPQWsHB7TbAjUvylzOOM76DLW-Zs2EDdnOkfVfDknGxzzaJh8OAiZ2Z6YNBFB5-3ZYS0ZJmjbEKnxUzzPmrOzt3moj5C9NO6-P6BkdIDqQ0ozXcIUsy3f6YEUEkLFuApGz1v6a7MWGBi_Rvt2V20NTVQ"/>
+</div>
+<h3 class="font-headline text-3xl mb-4">Spa Rituals</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Immersive body treatments and hydrotherapy designed to restore balance and calm the spirit.</p>
+</div>
+<!-- Bridal Styling -->
+<div class="md:col-span-7 group cursor-pointer">
+<div class="relative aspect-[16/9] mb-8 overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Bridal styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJM3Qafivtp3q-9yVx67jN622SfyAfS8ghZg8MtTtpFuC7MnGOetxcRWh2lURCyk92ccCL7LQ_3W4pFP3GFJ8x3bFh-MXXP83ny7m67FCgSiYxBioJebNn6AOK65bWtP17fValXxyh1sSbPP5KgOILQXkmn8fWeK51DmURWsHRNL-5dgH-6AJ3jvNKPtqXWpphIUKEsCb1UHHkJbiEwHscbGrZEDekD2Yuscm2gg2t5_7fRL0VSkNp7Hg8nf661jbx1pBpIY_Mug"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<h3 class="font-headline text-3xl">Bridal Styling</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Comprehensive bridal beauty journeys for your most unforgettable moments. From trial to aisle.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Story: Split-screen / Asymmetrical -->
+<section class="bg-surface-container-low py-40 overflow-hidden" id="about">
+<div class="max-w-[1440px] mx-auto px-6 md:px-12">
+<div class="grid grid-cols-12 gap-12 items-center">
+<div class="col-span-12 lg:col-span-5 space-y-10">
+<span class="font-label text-[10px] uppercase tracking-[0.4em] text-primary font-bold">Our Philosophy</span>
+<h2 class="font-headline text-6xl md:text-8xl leading-[0.9] tracking-tighter">A sanctuary <br/><span class="italic font-normal">beyond ordinary.</span></h2>
+<p class="text-xl text-on-surface-variant font-light leading-relaxed">
+                        At Beautique, we believe that self-care is not a luxury, but a vital ritual of modern living. Founded in 1956, our legacy is built on the understanding that true beauty emanates from a place of peace and restorative balance.
+                    </p>
+<button class="px-8 py-4 bg-on-surface text-white rounded-full font-label text-[10px] uppercase tracking-widest font-bold hover:bg-primary transition-all">
+                        Read Our Story
+                    </button>
+</div>
+<div class="col-span-12 lg:col-span-7 relative">
+<div class="aspect-[4/5] bg-surface-container-high rounded-xl overflow-hidden relative z-10 shadow-3xl">
+<img class="w-full h-full object-cover" data-alt="Zen spa portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLYD06O2NVlr1aejD8j1umHphNHq6VuMwkUjvpC5q_Fwwldwsj83MfBQpojT0DbXFIsyHTiWN_q-po2jzMkSQ65KKvEgdSzo2r1E40630wWGb-R8DhQVkRsieKTV4zULLcYcymsg4u4A5kfRvqYC9tiwk6rEMITIWLwx7kQefnqcWsIDqSS4fkJHgDPven3zgPhq0LxnGFeIBmFIIU7e9dFeB8_P5vYlSpxCRkglk-f_Agm31I33TIOF-78_pxkkAyLHwwlnDZkw"/>
+</div>
+<!-- Typography Overlay -->
+<div class="absolute -top-20 -right-20 pointer-events-none select-none hidden lg:block">
+<span class="text-[15vw] font-headline font-bold text-outline opacity-10">LEGACY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Gallery: Dense Tiled Grid -->
+<section class="py-32" id="gallery">
+<div class="max-w-[1440px] mx-auto px-6 md:px-12">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<h2 class="font-headline text-5xl tracking-tighter">Inside <span class="italic font-normal">the Sanctuary</span></h2>
+<a class="font-label text-[10px] uppercase tracking-widest text-primary font-bold hover:underline" href="#">@BEAUTIQUE_SPA</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Skincare products" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB67AtHWTnTriO99TdeB1jnON2VEFn7Hiuk4cK-A0ng74gaVR6s3D-Xna4rF4Ad3w-IEn_v8YwKsohNVM-Efpcu2HGnj_ruSNPZBavFWdkax0L9f8So_DlU_mqqd32BNoA8Z8n44FUpO3g2vs3WkIsXlUL7Xbt_4Ou3LuvXvK1vgqqxHA_aQgmrl-EdebjegOX7yJEOnFrTHqKhRJ9b4wUeHWsej42UTNOn6kxaMk-Hrv8AOuHneKW3U7-EfMyo_2eJL6jkIG2Vbw"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Salon chairs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOe_dTkMJhutLIMZZoos3y0b-9Qdf6IT6YCPq0ldCj9H_ohH9SVbqcBsYuQiHXKyGPqxY00_pfEkcylS_EDECLlGtjAFeIQTSceYUyr9eg2-U6Q8XWPCKivIeSO748yYTzlX_8X8yEaodM4nx4AwZ8G7MAMCKLeugmmI6ejY9JlvNhzvxO9LLbKa8sdxv866uHecXM-9dw77sM-OVC80QmSEFw1NGDOz_M0AeVuzUT6Z-bz6AaE85Wtd3x6ySPN6xOc2zXsy5nyg"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group md:row-span-2 md:aspect-auto">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Spa lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZsjBPAwpuSOTEef-u4reffyoUB9yeDbQ-eMf3_q0uErgFNXHeu_bkLWQ3ubg98jB-OABpLK5vLyKV6n5VujR7ZopEjYzCICG6j7E5Z-rGXb50AjxPHdAuuaiMICC4Hawx3N7BEDeWt9U52_jyAUhWq8eLf5f_QYSCgS1cAojEshPgFZUaog7l5D0pxnZo-rKW0y5BWgeUMsoGazjXOp2pXMK9JwVWj7y2fRZ2KxUASyt6l8G02gPL5bVeaH_GfIolnKIOcGUZDQ"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Nail artistry" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv5sZxFJ6uQYGm0wjmK7ysliUywUvxEad-geLdvJXSZ5enfsjx9TEXRU_AOCacON4CYhbTKJknXc7yHGRuVBjI5VIGm6amFKkQvO0rfWyYeJfl4U9BRANF_xTKsK1zrbWzvzRoacZjAXRthCK0CSWs2AlShxc9JSevbRTdjlbm1Ffm7Agp1QoNKpETHx4rLeePm6CK6fJ9wRO9OW07bLa7EncB6xuXIWw54aN-5VMVASzEO3BnGoGQAnz8Iy17ka6qiq-MtWRF2A"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Relaxing atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7pNiYagbjztZ-xw6w_fvxtN5a1D48fCE3Ye6dJ9DCJxsjQJKhVS1GNmZbGbBLucOhvY780Fm4VpD4EAUfn_1GXmEdAbhJGJAaMWAHJaiXiZQwKhJjHay8boeUOQAfO_Ft1tLb1NwPMmeIu4LnY3V_hFh4WD9xdNkIyrlpdXvStL1XoAeShzvjVRlBuqWkPQfmCKLqhxCs4PDSbjPEn3YFOiDM1WpSFmxTiHjYGxXnx3JqblOKfWh2C0YVr2a6vO4ts73ZAjUcIw"/>
+</div>
+<!-- Row 2 -->
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjnfipR633-WYriD5EJuTQxl87o-Afh4iIp_0NwsKAtQpinZ92j7zzYmQN6DssI14yVDQv3TWB_N8p_vKYd5zzpMHbwKkmQ6jzIjjiF4xBUXD6JUo_gEi2GAIJAEIzKiT6bEN_I_0TXdDIapbgdz2sTPC8gaoBoI_skyPOOJeIqRdL01MykuclUEmDsCSZiVKEqoM3ZqXd2QVh9qRJx_DqHm8AI_K3mR7G-GgMqWBKRs3eg2vWfrdQF2cye6Ih2WvGQtXyjgxH2Q"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Style detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNFf1g9ixFs4xbmHlajY__OvLw1hbIcU-6L4wtMrBS7DEK73Y_GYYyf2z4bEMouT-ZULVn_444w84E3i72Ho2P0MAL4vJ4cWSWZ7XvVI2MOR1ZHf6g7SptGwRKY3pBr0MtjRWPjr-iLOg2zBo_rx3pgF94dLGDAEyVaqTl_POyImUuqSttoyy_YAOq02PeazXODl6emT8QR0AxDEYNaJfdiYSFbFNspp2eJmdzIJhAon-U5j8GzTks2rs-emkh403AXuc8ZMRI0g"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Bridal detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV7itk5wAtzYYwkqSmvc9v0O_FhkZHsqQ2hKCHKNS3Q8libPUoDpgCBun9g9OPT0naclS6H5-VzFyn6Nwn3yg8vQDAJ6FKkO9nFDMhi6vBWFJxQmeHd5DwsqiRigioWlrD546pcnTdeTugdXdbc6CRuybhTa4pZWsmHdu7cqovi3oeaVHBW9moL-Mu3wtX7V9A7S8ATa6bwM1-aP3SCTeKvpJqcQmM96BJOtf7SJXN5EtZtJarS7zLTyTWXrb_WptWBRKRb3anmA"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Interior wide" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOuxz_NnLFnhHBAEGIoC7BbbrJ0kI3LA4OfW0Tnuo6Ok0ggG1cClFUCUGu7N9fsALdRT_mTBJ3hlwGNAQZxYin6qW6l7HgWpEX0GnY1kZvRqfBsKsp-p48uPR2RmD3NpigEUwedZ-CkFZGTsjQu27RYiGIrJLS0-yKvoPT1iJcex7_X41OXP4eEvUhDePPst-9qp6IzZY4VMLRA1jdIgQcOBKmmmXnhIs9q1RpyoZHjKJrakrK3PNLu4Pkp4tIgAK3FLSo2CfrXg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA: Bold, Minimalist -->
+<section class="py-40 bg-on-surface text-white">
+<div class="max-w-[1440px] mx-auto px-6 md:px-12 text-center">
+<h2 class="font-headline text-6xl md:text-8xl lg:text-9xl leading-[0.9] tracking-tighter mb-16">
+                Your <span class="italic font-normal">shortcut</span> <br/> to radiance.
+            </h2>
+<button class="bg-primary text-white px-16 py-6 rounded-full font-label text-sm uppercase tracking-[0.3em] font-extrabold hover:bg-white hover:text-on-surface transition-all duration-300">
+                Book Your Session
+            </button>
+</div>
+</section>
+</main>
+<!-- Footer: Clean, Bold, Multi-column -->
+<footer class="bg-white border-t border-surface-variant/30 py-24 px-6 md:px-12">
+<div class="max-w-[1440px] mx-auto">
+<div class="grid grid-cols-12 gap-12 mb-24">
+<div class="col-span-12 md:col-span-4">
+<a class="flex items-center gap-6 group mb-8" href="#">
+<div class="relative w-16 h-16 flex items-center justify-center">
+<div class="absolute inset-0 border border-on-surface/20 rounded-full"></div>
+<svg class="absolute inset-0 w-full h-full -rotate-90" viewbox="0 0 100 100">
+<path d="M 15, 50 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="transparent" id="curve-footer"></path>
+<text class="text-[7px] uppercase tracking-[0.2em] fill-on-surface-variant font-bold">
+<textpath xlink:href="#curve-footer">Day Spa &amp; Salon • Who we are •</textpath>
+</text>
+</svg>
+<span class="font-headline text-3xl text-primary">B</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-3xl tracking-[0.3em] uppercase leading-none">Beautique</span>
+<span class="font-label text-[10px] uppercase tracking-[0.5em] text-on-surface-variant mt-2">Day Spa &amp; Salon</span>
+</div>
+</a>
+<p class="text-on-surface-variant text-sm max-w-xs leading-relaxed">
+                    Providing a curated sanctuary of beauty and wellness for the modern woman since 1956. Based in Beverly Hills, serving the world.
+                </p>
+<div class="flex space-x-6 text-on-surface">
+<a class="hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-primary transition-colors" href="#">Pinterest</a>
+</div>
+</div>
+<div class="col-span-6 md:col-span-2 space-y-6">
+<h4 class="font-label text-[10px] uppercase tracking-widest font-extrabold text-primary">Studio</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-on-surface transition-colors" href="#">Hair Design</a></li>
+<li><a class="hover:text-on-surface transition-colors" href="#">Skin Therapy</a></li>
+<li><a class="hover:text-on-surface transition-colors" href="#">Spa Rituals</a></li>
+<li><a class="hover:text-on-surface transition-colors" href="#">Nail Artistry</a></li>
+</ul>
+</div>
+<div class="col-span-6 md:col-span-2 space-y-6">
+<h4 class="font-label text-[10px] uppercase tracking-widest font-extrabold text-primary">About</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-on-surface transition-colors" href="#">Our Legacy</a></li>
+<li><a class="hover:text-on-surface transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-on-surface transition-colors" href="#">Press</a></li>
+<li><a class="hover:text-on-surface transition-colors" href="#">Gift Cards</a></li>
+</ul>
+</div>
+<div class="col-span-12 md:col-span-4 space-y-6">
+<h4 class="font-label text-[10px] uppercase tracking-widest font-extrabold text-primary">Location</h4>
+<div class="space-y-2 text-on-surface-variant text-sm">
+<p>124 Luxury Lane</p>
+<p>Beverly Hills, CA 90210</p>
+<p class="pt-4 font-bold text-on-surface">T: (555) 123-4567</p>
+<p class="font-bold text-on-surface">E: hello@beautiquespa.com</p>
+</div>
+</div>
+</div>
+<div class="pt-12 border-t border-surface-variant/20 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest">© 2024 Beautique Day Spa &amp; Salon. All Rights Reserved.</p>
+<div class="flex gap-8 text-[10px] font-bold tracking-widest uppercase text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
